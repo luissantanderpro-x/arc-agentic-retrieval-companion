@@ -21,7 +21,7 @@ the turn. Source is private; walkthrough available on request.
 
 ## Demo
 
-[GIF]
+Upon Request
 
 ## License
 
